@@ -13,16 +13,24 @@
 
 ### 0.1 檢查
 
+開始 -> 輸入 virtualbox 
+要有該程式出現，若沒有請 安裝 virtualbox
+
 開始 -> 輸入 cmd -> 命令提示字元 介面出現
 
 >  vagrant
+
+要有指令列表出來，若沒有請安裝 vagrant 
 
 >  cd c:\vagrant 
 
 >  dir
 
+要有 package.box 檔案出現,若沒有請下載此檔案
+
+
+## 開始啟動
 
 
 
 
-##

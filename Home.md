@@ -10,6 +10,8 @@
 3. 建立資料夾 c:\vagrant
 4. 下載 課程專用 vm (vagrant box ) 到 c:\vagrant
   * package.box https://sourceforge.net/projects/hadoop-classroom/files/vm/
+5. 下載 課程vm啟動腳本到 c:\vagrant 
+https://raw.githubusercontent.com/waue0920/nchc_vagrant/master/vagrant_manually/Vagrantfile
 
 ### 0.1 檢查
 
@@ -26,11 +28,11 @@
 
 >  dir
 
-要有 package.box 檔案出現,若沒有請下載此檔案
+要有 package.box 與 Vagrant 檔案出現,若沒有請下載檔案
 
 
 ## 開始啟動
 
-
+> vagrant up 
 
 

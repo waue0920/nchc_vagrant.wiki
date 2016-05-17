@@ -1,0 +1,28 @@
+# setup hadoop cluster by vagrant vm
+
+本文件能幫助你在 windows 環境內快速建置一套 hadoop 虛擬叢集
+
+## 0. prepare 
+
+1. 安裝 virtualbox 
+2. 安裝 vagrant    
+  * ps : 以上可至官網下載，或到此網址下載  https://sourceforge.net/projects/hadoop-classroom/files/tool/
+3. 建立資料夾 c:\vagrant
+4. 下載 課程專用 vm (vagrant box ) 到 c:\vagrant
+  * package.box https://sourceforge.net/projects/hadoop-classroom/files/vm/
+
+### 0.1 檢查
+
+開始 -> 輸入 cmd -> 命令提示字元 介面出現
+
+>  vagrant
+
+>  cd c:\vagrant 
+
+>  dir
+
+
+
+
+
+##

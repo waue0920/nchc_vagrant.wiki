@@ -43,11 +43,11 @@ ps : 注意是 Vagrant 而不是 Vagrant.txt
 
 1. 執行 putty.exe
 2. host : 127.0.0.1  , port 2222
-3. 帳號密碼  vagrant / vagrant 
+3. 帳號密碼  hadoop / hadoop
 
 ## 連入 slave
 
 1. 執行 putty.exe
 2. host : 127.0.0.1  , port 2200
-3. 帳號密碼  vagrant / vagrant 
+3. 帳號密碼  hadoop / hadoop
 

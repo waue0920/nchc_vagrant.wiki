@@ -6,6 +6,7 @@
 
 1. 安裝 virtualbox 
 2. 安裝 vagrant    
+3. 下載 putty.exe
   * ps : 以上可至官網下載，或到此網址下載  https://sourceforge.net/projects/hadoop-classroom/files/tool/
 3. 建立資料夾 c:\vagrant
 4. 下載 課程專用 vm (vagrant box ) 到 c:\vagrant
@@ -26,13 +27,27 @@ https://raw.githubusercontent.com/waue0920/nchc_vagrant/master/vagrant_manually/
 
 >  cd c:\vagrant 
 
+>  move Vagrantfile.txt Vagrantfile
+
 >  dir
 
-要有 package.box 與 Vagrant 檔案出現,若沒有請下載檔案
+ps : 要有 package.box 與 Vagrant 檔案出現,若沒有請下載檔案
 
+ps : 注意是 Vagrant 而不是 Vagrant.txt 
 
 ## 開始啟動
 
 > vagrant up 
 
+## 連入 master
+
+1. 執行 putty.exe
+2. host : 127.0.0.1  , port 2222
+3. 帳號密碼  vagrant / vagrant 
+
+## 連入 slave
+
+1. 執行 putty.exe
+2. host : 127.0.0.1  , port 2200
+3. 帳號密碼  vagrant / vagrant 
 

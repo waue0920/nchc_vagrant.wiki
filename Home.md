@@ -6,6 +6,8 @@
 
 [利用 vagrant vm 快速架設hadoop cluster (part2)](https://waue0920.wordpress.com/2016/05/18/%E5%88%A9%E7%94%A8-vagrant-vm-%E5%BF%AB%E9%80%9F%E6%9E%B6%E8%A8%ADhadoop-cluster-part2/)
 
+[操作 hadoop cluster https://waue0920.wordpress.com/2016/05/25/%E9%96%8B%E5%A7%8B%E4%BD%BF%E7%94%A8-hadoop-cluster-hdfs-mapreduce/]
+
 
 ## 0. prepare 
 

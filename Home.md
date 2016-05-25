@@ -1,12 +1,13 @@
 # setup hadoop cluster by vagrant vm
 
-本文件能幫助你在 windows 環境內快速建置一套 hadoop 虛擬叢集, 詳細圖文版請參考 以下兩篇
+本文件能幫助你在 windows 環境內快速建置一套 hadoop 虛擬叢集, 詳細圖文版請參考 以下幾篇
 
 [利用 vagrant vm 快速架設hadoop cluster (part1)](https://waue0920.wordpress.com/2016/05/18/%E5%88%A9%E7%94%A8-vagrant-vm-%E5%BF%AB%E9%80%9F%E6%9E%B6%E8%A8%ADhadoop-cluster/)
 
 [利用 vagrant vm 快速架設hadoop cluster (part2)](https://waue0920.wordpress.com/2016/05/18/%E5%88%A9%E7%94%A8-vagrant-vm-%E5%BF%AB%E9%80%9F%E6%9E%B6%E8%A8%ADhadoop-cluster-part2/)
 
-[操作 hadoop cluster https://waue0920.wordpress.com/2016/05/25/%E9%96%8B%E5%A7%8B%E4%BD%BF%E7%94%A8-hadoop-cluster-hdfs-mapreduce/]
+[操作 hadoop cluster ] 
+(https://waue0920.wordpress.com/2016/05/25/%E9%96%8B%E5%A7%8B%E4%BD%BF%E7%94%A8-hadoop-cluster-hdfs-mapreduce/)
 
 
 ## 0. prepare 
